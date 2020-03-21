@@ -4,9 +4,8 @@ Naming Convention (discussion, but we need to define it)
 * Our own additional "Thunderbird only" APIs are called MailExtension APIs.
 * The top-level "group" is called "add-ons" and we have
   * "legacy add-ons" (pre TB68),
-  * "legacy WebExtension add-ons" (TB68 using the lagacy flag),
-  * "WebExtension add-ons" (TB68+ and not using the lagacy flag)
-
+  * "legacy WebExtension add-ons" (TB68 using the legacy flag),
+  * "WebExtension add-ons" (TB68+ and not using the legacy flag)
 * legacy comes in two flavours: XUL and Bootstrapped
 * each add-on type can be either a "theme" or an "extension"
 * A "MailExtension" is an addon (or just an extension, excluding themes?) which using MailExtensions API (?)
