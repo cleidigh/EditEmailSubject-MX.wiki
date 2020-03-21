@@ -11,8 +11,8 @@ Developing Thunderbird Add-Ons
   * [Legacy Add-Ons](Legacy-Add-Ons)
   * [MailExtensions](MailExtensions)
 * Examples
-  * Extension Howto Tutorial
-  * Theme Howto Tutorial
+  * [Extension Howto Tutorial](https://developer.thunderbird.net/add-on-examples/hello-world-add-on)
+  * [Theme Howto Tutorial](https://developer.thunderbird.net/add-on-examples/web-extension-themes)
   * [Example Repository](https://github.com/thundernest/sample-extensions)
 * Converting Legacy Add-Ons to MailExtension
   * TB52 -> TB60
