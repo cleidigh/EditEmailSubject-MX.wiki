@@ -1,7 +1,6 @@
 Developing Add-Ons
 * About Thunderbird Add-Ons
-  * Legacy Add-Ons
-    * Pointers to MDN docs and everything related to legacy (and WX Experiemnts)
+  * [Legacy Add-Ons](_legacy_addons)
   * MailExtensions (diagram of components, WX vs MX, non-working WX in TB, TB UI is not yet content scripts)
 * MailExtensions Examples
   * Extension
