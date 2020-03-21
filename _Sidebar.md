@@ -1,5 +1,5 @@
-Developing Add-Ons
-* About Thunderbird Add-Ons
+Developing Thunderbird Add-Ons
+* About Add-Ons
   * [Legacy Add-Ons](Legacy-Add-Ons)
   * [MailExtensions](MailExtensions)
 * Examples
