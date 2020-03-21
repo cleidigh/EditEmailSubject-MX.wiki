@@ -1,6 +1,6 @@
 # Wiki
 
-[Naming Convention](Documentation)
+[Naming Conventions](Documentation)
 
 
 # Doc Draft
