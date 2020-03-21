@@ -25,6 +25,6 @@ Developing Add-Ons
   * TB52 -> TB60
   * TB60 -> TB68
   * TB68 -> TB78
-* Debugging in Thunderbird
+* [Debugging in Thunderbird](debugging)
 
 Where to slip in WX experiments?
