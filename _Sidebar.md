@@ -3,7 +3,7 @@
 [Naming Convention](Documentation)
 
 
-# Doc Draft for DTN
+# Doc Draft
 
 Developing Thunderbird Add-Ons
 
