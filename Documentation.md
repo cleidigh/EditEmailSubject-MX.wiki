@@ -11,7 +11,7 @@ Naming Convention (discussion, but we need to define it)
 * A "MailExtension" is an addon (or just an extension, excluding themes?) which using MailExtensions API (?)
 
 
-Add-Ons
+Developing Add-Ons
 * About Thunderbird Add-Ons
   * Legacy Add-Ons
     * Pointers to MDN docs and everything related to legacy (and WX Experiemnts)
