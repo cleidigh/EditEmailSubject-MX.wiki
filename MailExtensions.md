@@ -1,0 +1,1 @@
+diagram of components, WX vs MX, non-working WX in TB, TB UI is not yet content scripts
