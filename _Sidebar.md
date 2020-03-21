@@ -1,5 +1,5 @@
 Developing Thunderbird Add-Ons
-<sub>
+
 * About Add-Ons
   * [Legacy Add-Ons](Legacy-Add-Ons)
   * [MailExtensions](MailExtensions)
@@ -12,4 +12,3 @@ Developing Thunderbird Add-Ons
   * TB60 -> TB68
   * TB68 -> TB78
 * [Debugging in Thunderbird](Debugging-in-Thunderbird)
-</sub>
