@@ -9,6 +9,3 @@ Naming Convention (discussion, but we need to define it)
 * legacy comes in two flavours: XUL and Bootstrapped
 * each add-on type can be either a "theme" or an "extension"
 * A "MailExtension" is an addon (or just an extension, excluding themes?) which using MailExtensions API (?)
-
-
-Where to slip in WX experiments?
