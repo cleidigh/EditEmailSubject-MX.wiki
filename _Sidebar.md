@@ -1,10 +1,9 @@
-Naming Convention
+# Wiki
 
-***
+[Naming Convention](Documentation)
 
-Draft for DTN
 
-***
+# Doc Draft for DTN
 
 Developing Thunderbird Add-Ons
 
