@@ -8,5 +8,7 @@ Naming Convention (discussion, but we need to define it)
   * "WebExtension add-ons" (TB68+ and not using the legacy flag)
 * legacy comes in two flavours: Overlays/Classic(ASK!) and Bootstrapped
 * each add-on type can be either a "theme" or an "extension"
-
+ - due themes still show up in the "theme section"
+ - difference between "themes" and light weight themes"
+ - themes deprectaed
 * A "MailExtension" is an extenion using WebExtension technology in Thunderbird (WebExtension API + MailExtension API)
