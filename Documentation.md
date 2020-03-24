@@ -6,6 +6,7 @@ Naming Convention (discussion, but we need to define it)
   * "legacy add-ons" (pre TB68),
   * "legacy WebExtension add-ons" (TB68 using the legacy flag),
   * "WebExtension add-ons" (TB68+ and not using the legacy flag)
-* legacy comes in two flavours: XUL and Bootstrapped
+* legacy comes in two flavours: Overlays/Classic(ASK!) and Bootstrapped
 * each add-on type can be either a "theme" or an "extension"
-* A "MailExtension" is an addon (or just an extension, excluding themes?) which using MailExtensions API (?)
+
+* A "MailExtension" is an extenion using WebExtension technology in Thnderbird (WebExtension API + MailExtension API)
