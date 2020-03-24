@@ -11,4 +11,6 @@ Naming Convention (discussion, but we need to define it)
   * due themes still show up in the "theme section"
   * difference between "themes" and light weight themes"
   * themes deprectaed
-* A "MailExtension" is an extenion using WebExtension technology in Thunderbird (WebExtension API + MailExtension API)
+* A "MailExtension" is an extenion/theme/languagepack using WebExtension technology in Thunderbird (WebExtension API + MailExtension API)
+
+John: add Language packs to top add-on page on DTN
