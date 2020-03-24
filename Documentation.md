@@ -9,4 +9,4 @@ Naming Convention (discussion, but we need to define it)
 * legacy comes in two flavours: Overlays/Classic(ASK!) and Bootstrapped
 * each add-on type can be either a "theme" or an "extension"
 
-* A "MailExtension" is an extenion using WebExtension technology in Thnderbird (WebExtension API + MailExtension API)
+* A "MailExtension" is an extenion using WebExtension technology in Thunderbird (WebExtension API + MailExtension API)
