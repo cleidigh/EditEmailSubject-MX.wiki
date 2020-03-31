@@ -10,7 +10,7 @@ Developing Thunderbird Add-Ons
 * About Add-Ons
   * [Legacy Add-Ons](Legacy-Add-Ons)
   * [MailExtensions](MailExtensions)
-    * [Permission System](Permission)
+    * [Introduction to Permission System](Permission)
   * [Coding Guidelines](Coding-Guidelines)
 
 * Examples
