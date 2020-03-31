@@ -1,0 +1,2 @@
+- no inline scripts
+- no inline event handlers
