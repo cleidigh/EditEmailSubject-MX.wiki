@@ -10,6 +10,7 @@ Developing Thunderbird Add-Ons
 * About Add-Ons
   * [Legacy Add-Ons](Legacy-Add-Ons)
   * [MailExtensions](MailExtensions)
+    * [Permission](Permission)
   * [Coding Guidelines](Coding-Guidelines)
 
 * Examples
