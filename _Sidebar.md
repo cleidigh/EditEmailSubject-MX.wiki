@@ -10,6 +10,8 @@ Developing Thunderbird Add-Ons
 * About Add-Ons
   * [Legacy Add-Ons](Legacy-Add-Ons)
   * [MailExtensions](MailExtensions)
+  * [Coding Guidelines](Coding-Guidelines)
+
 * Examples
   * [Extension Howto Tutorial](https://developer.thunderbird.net/add-on-examples/hello-world-add-on)
   * [Theme Howto Tutorial](https://developer.thunderbird.net/add-on-examples/web-extension-themes)
