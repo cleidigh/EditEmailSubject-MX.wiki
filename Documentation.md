@@ -1,4 +1,4 @@
-Naming Convention (discussion, but we need to define it)
+Naming Convention
 * The technology is called WebExtension as used by Chrome and FF
 * The default APIs are called WebExtension API (coming from FF)
 * Our own additional "Thunderbird only" APIs are called MailExtension APIs.
