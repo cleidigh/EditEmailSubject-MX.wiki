@@ -1,6 +1,6 @@
 # Wiki
 
-* [Naming Conventions](Documentation)
+* [Naming Conventions](Naming-Conventions)
 * [Coding Guidelines](Coding-Guidelines)
 * [Missing on DTN](Missing-on-DTN)
 
