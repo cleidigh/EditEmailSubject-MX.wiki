@@ -1,1 +1,0 @@
-List of Permission and explenations where permissions might be needed.
